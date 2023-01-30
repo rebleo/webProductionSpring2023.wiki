@@ -1,4 +1,4 @@
-Monday February 7
+Monday February 6
 * Discuss readings
 * Review Unix Commands
 * Setting up Git + Github Pages
