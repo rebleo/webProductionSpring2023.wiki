@@ -9,9 +9,11 @@
 
 ##### In class exercise:
 1. Sign up for Github. Make sure to verify your account. KEEP IN MIND YOUR CLASS WEBSITE WILL HAVE YOUR USERNAME IN THE URL. 
-2. Download + install a text editor - VSC, Atom, Sublime
+2. Download + install a text editor - VSC, Sublime
+
 
 ##### Assignment for Monday:
+* Install Git - [https://git-scm.com/book/en/v2/Getting-Started-Installing-Git](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
 * Readings:  
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
   * [Long Live the Web](http://oldobjectsnewideas.com/_reading/Berners-Lee_LongLiveWeb2010.pdf) - Tim Berners Lee, 2010 
