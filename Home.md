@@ -5,7 +5,7 @@
 * Simeon
 * Yaya
 * Youssef
-* Fanny
+* Fanny - [Fanny's site] (https://fannyjasmin.github.io/)
 * Ivan
 * Gabriel
 * Mete - [mete's site](https://metemetioglu.github.io)
