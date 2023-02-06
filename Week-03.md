@@ -1,2 +1,2 @@
-We do not hav eclass nxt monday or the following... we meet again:
+###### We do not have class nxt monday or the following... we meet again:
 Tuesday Feb 21
