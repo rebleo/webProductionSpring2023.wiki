@@ -8,7 +8,7 @@
 * Fanny
 * Ivan
 * Gabriel
-* Mete
+* Mete - [mete's site](https://metemetioglu.github.io)
 * MAliya
 * Sofia
 * Fairoz
