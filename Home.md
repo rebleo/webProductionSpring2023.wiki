@@ -6,7 +6,7 @@
 * Yaya
 * Youssef
 * Fanny - [Fanny's site](https://fannyjasmin.github.io/)
-* Ivan - [Ivan's Site](https://xivani.github.io/ivanindex.html)
+* Ivan - [Ivan's site](https://xivani.github.io/)
 * Gabriel
 * Mete - [mete's site](https://metemetioglu.github.io)
 * MAliya
