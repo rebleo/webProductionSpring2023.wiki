@@ -7,7 +7,7 @@
 * Youssef
 * Fanny - [Fanny's site](https://fannyjasmin.github.io/)
 * Ivan - [Ivan's site](https://xivani.github.io/)
-* Gabriel - https://hoikent.github.io/
+* Gabriel - [Gabriel's site](https://hoikent.github.io/)
 * Mete - [mete's site](https://metemetioglu.github.io)
 * MAliya
 * Sofia
