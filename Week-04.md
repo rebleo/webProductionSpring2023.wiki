@@ -2,3 +2,4 @@
 * Intro to the box model
 
 ##### Assignment for Monday
+* Reading - [Aureia Harvey + the Future of Digital Sculpture](https://www.rightclicksave.com/article/auriea-harvey-and-the-future-of-digital-sculpture?hss_channel=tw-1486737250826211340) - 2021.
