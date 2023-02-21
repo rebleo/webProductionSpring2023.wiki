@@ -13,6 +13,6 @@
 * Sofia
 * Fairoz
 * Mubassira
-* Yasmine
+* Yasmine- [Yasmine’s site](https://yasminetouta.github.io)
 * Emmanuel
 * Anson - [Anson's site](https://maxmilk.github.io/)
