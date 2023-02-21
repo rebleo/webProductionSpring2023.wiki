@@ -2,7 +2,7 @@
 #### Tuesday Feb 21 -- starting at 12:45
 * Review Github + Github Pages
 * Discuss berger response sites
-* Intro to the box model
+* Intro to the box model + CSS positioning
 
 ##### Assignment for Monday
 * Do [this MDN positioning tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning) start to finish
