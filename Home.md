@@ -2,7 +2,7 @@
 * rebecca - [reb's site](http://rebleo.github.io)
 * Adiba
 * Neena - [Neena's site](http://neenabousquet.github.io)
-* Simeon - [my fantastic amazing class site](https://scoulter01.github.io/) 🦦
+* Simeon - [Simeon's site](https://scoulter01.github.io) 🦦
 * Yaya
 * Youssef
 * Fanny - [Fanny's site](https://fannyjasmin.github.io/)
