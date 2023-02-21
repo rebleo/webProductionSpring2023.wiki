@@ -4,6 +4,7 @@
 * Discuss berger response sites
 * Intro to the box model + CSS positioning
 
+##### [video of Github + Github pages workflow](https://nyu.zoom.us/rec/share/E0PlpcnCSWh0viGRfuZ5jqqEcFOQv66SluTbUKdj1IDkOGVH4sd50YYtB6WD7JJO.zpmkZQ4cXj_WhHrr)
 ##### Assignment for Monday
 * Do [this MDN positioning tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning) start to finish
 * From that code start building out your class site. Remember to organize your code with index.html files inside directories. Link to each week's homework (live on github pages) you have created so far.
