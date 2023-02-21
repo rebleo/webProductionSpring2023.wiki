@@ -1,7 +1,7 @@
 ### Welcome to the webProductionSpring2023 wiki!
 * rebecca - [reb's site](http://rebleo.github.io)
 * Adiba
-* Neena
+* Neena - [Neena's site](http://neenabousquet.github.io)
 * Simeon - [my fantastic amazing class site](https://scoulter01.github.io/) 🦦
 * Yaya
 * Youssef
