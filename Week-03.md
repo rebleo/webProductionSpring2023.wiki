@@ -8,7 +8,11 @@
 * Reading:  
   * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
 * Create a web page that responds to the reading. Must include text and image. Include box model properties: [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding), [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin) + [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border)
-* Your site must include: - 
+* Your site must be live on Github Pages and include: - 
   * at least three HTML pages connected via [RELATIVE hyperlinks](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks#absolute_versus_relative_urls)
-  * external css styling
+  * external css styling controlling all three pages. **note: yr CSS should be new for every assignment**
+  * at least one use of the [id](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/id) + [class](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/class) attributes
   * padding(), margin(), border()
+  * two different fonts
+  * at least one interactive CSS styling - [hover](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover) for example
+  * consideration given to design, how can you use scale + images to create a dynamic webpage?
