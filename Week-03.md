@@ -5,9 +5,8 @@
 * Intro to the box model
 
 ##### Assignment for Monday
-* Reading:  
-  * [As We May Think](https://www.theatlantic.com/magazine/archive/1945/07/as-we-may-think/303881/) - Vannevar Bush, 1945
-* Create a web page that responds to the reading. Must include text and image. Include box model properties: [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding), [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin) + [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border)
+* Do [this MDN positioning tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning) start to finish
+* Create a web page that responds to Berger "reading" from last week. Must include text and image. Include box model properties: [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding), [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin) + [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border)
 * Your site must be live on Github Pages and include: - 
   * at least three HTML pages connected via [RELATIVE hyperlinks](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks#absolute_versus_relative_urls)
   * external css styling controlling all three pages. **note: yr CSS should be new for every assignment**
