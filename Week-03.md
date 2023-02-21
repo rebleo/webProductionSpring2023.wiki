@@ -6,6 +6,8 @@
 
 ##### Assignment for Monday
 * Do [this MDN positioning tutorial](https://developer.mozilla.org/en-US/docs/Learn/CSS/CSS_layout/Positioning) start to finish
+* From that code start building out your class site. Remember to organize your code with index.html files inside directories. Link to each week's homework (live on github pages) you have created so far.
+###### Reading Response Site:
 * Create a web page that responds to Berger "reading" from last week. Must include text and image. Include box model properties: [padding](https://developer.mozilla.org/en-US/docs/Web/CSS/padding), [margin](https://developer.mozilla.org/en-US/docs/Web/CSS/margin) + [border](https://developer.mozilla.org/en-US/docs/Web/CSS/border)
 * Your site must be live on Github Pages and include: - 
   * at least three HTML pages connected via [RELATIVE hyperlinks](https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML/Creating_hyperlinks#absolute_versus_relative_urls)
