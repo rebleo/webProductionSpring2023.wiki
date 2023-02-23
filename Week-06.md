@@ -1,2 +1,2 @@
-##### Monday March 13 - Assignment #4 Due
-* Discuss Animation responses
+##### Monday March 13 - No class 
+Use this time to work on your presentation site with your partner
