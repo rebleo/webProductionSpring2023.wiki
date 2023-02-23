@@ -1,4 +1,5 @@
-##### Monday april 3
+##### Monday April 3 -- Assignment #6 DUE
+* net.art pair programming presentations
 
 
 
