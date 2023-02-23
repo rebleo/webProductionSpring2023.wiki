@@ -1,4 +1,4 @@
-##### Monday March 27 - 
+##### Monday March 27 - Class site check in!
 * CSS Animations
 
 ##### Assignment #6 CSS animations - Read either of the below texts in advance of Thursday's class
