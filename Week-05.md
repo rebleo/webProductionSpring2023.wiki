@@ -1,9 +1,7 @@
 ##### Monday March 6 - Assignment #3 Due
 * Discuss Harvey response sites
 * CSS Animations
-
-
-
+* intro to net.art + the pair programming presentation
 
 
 ##### Assignment #4 Animation - Read either of the below texts + craft an animated response!
