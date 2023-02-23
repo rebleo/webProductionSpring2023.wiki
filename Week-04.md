@@ -6,11 +6,13 @@
 * intro to net art
 
 ##### Assignment for Monday March 6
-* Reading - [Aureia Harvey + the Future of Digital Sculpture](https://www.rightclicksave.com/article/auriea-harvey-and-the-future-of-digital-sculpture?hss_channel=tw-1486737250826211340) - 2021.
+* Reading: [Aureia Harvey + the Future of Digital Sculpture](https://www.rightclicksave.com/article/auriea-harvey-and-the-future-of-digital-sculpture?hss_channel=tw-1486737250826211340) - 2021 + [The History of net art](https://oldobjectsnewideas.com/_reading/greene_netart.pdf) - 2014
+* Research: Look through[Rhizome's net.art Anthology](https://anthology.rhizome.org/) or [Chronus Art Center's WE-LINK online exhibitions](http://we-link.chronusartcenter.org/) - find a few projects you think are interesting. Be prepared for next week to break up into partners or groups of three to begin work on a pair programming project
+
 
 ###### Reading Response Site:
 * Create a **FRESH CSS** file - do not reuse any code from last week. Should start from scratch every week until we get to larger projects. 
-* Create a web page that responds to the Aureia Harvey interview. Must include text and image. Include box model properties: padding, margin + border
+* Create a web page that responds to the Aureia Harvey interview (using the net.art article for context). Must include text and image. Include box model properties: padding, margin + border
 * Your site must be live on Github Pages and include: 
   * At least one instance of the [flex](https://developer.mozilla.org/en-US/docs/Web/CSS/flex) and [grid](https://developer.mozilla.org/en-US/docs/Web/CSS/grid) display properties. 
   * at least one use of the [id](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/id) + [class](https://developer.mozilla.org/en-US/docs/Web/HTML/Global_attributes/class) attributes
