@@ -1,4 +1,5 @@
 ##### Monday April 3 -- Assignment #6 DUE
+* Discuss animation sites
 
 
 
