@@ -1,7 +1,7 @@
 ##### Monday March 6 - Assignment #3 Due
 * Discuss Harvey response sites
 * net.art !!
-* figure out net.art pair + breakout rooms to discuss
+* figure out net.art pair + breakout rooms to discuss with yr partner
 
 
 ###### net.art pairs + projects:
