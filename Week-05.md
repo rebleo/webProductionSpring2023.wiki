@@ -4,6 +4,10 @@
 * figure out net.art pair + breakout rooms to discuss
 
 
+###### net.art pairs + projects:
+
+
+
 ##### Assignment for Monday March  #4 + #5 net.art
 
 
