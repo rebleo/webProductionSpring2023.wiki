@@ -3,7 +3,7 @@
 * Review class + ids
 * Intro to responsive web dev
   * Flex display
-* intro to net art
+* intro to net art and [the net.art pair programming project](https://github.com/rebleo/webProductionSpring2023/tree/main/week05)
 
 ##### Assignment for Monday March 6
 * Reading: [Aureia Harvey + the Future of Digital Sculpture](https://www.rightclicksave.com/article/auriea-harvey-and-the-future-of-digital-sculpture?hss_channel=tw-1486737250826211340) - 2021 + [The History of net art](https://oldobjectsnewideas.com/_reading/greene_netart.pdf) - 2014
