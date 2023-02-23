@@ -1,4 +1,4 @@
-##### Monday February 27
+##### Monday February 27 - Assignment #2 - positioning Ways of Seeing Due
 * Review the Box Model 
 * Review class + ids
 * Intro to responsive web dev
@@ -18,3 +18,5 @@
   * two different fonts
   * at least one interactive CSS styling - [hover](https://developer.mozilla.org/en-US/docs/Web/CSS/:hover) for example
   * consideration given to design, how can you use scale + images to create a dynamic webpage?
+
+##### Assignment #3 Harvey Responses:
