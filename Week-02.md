@@ -15,7 +15,7 @@ Reading: John Berger -  Ways Of Seeing episodes 1, 2, 3, 4 (approx 1 hour 45 min
   * episode 2: https://www.youtube.com/watch?v=m1GI8mNU5Sg 
   * episode 3: https://www.youtube.com/watch?v=Z7wi8jd7aC4
   * episode 4: https://www.youtube.com/watch?v=5jTUebm73IY
-Post a link to yr response below
+
 
 #### Berger response sites
 * simeon - [ways fo seeing? more like ways fo clicking](http://github.io/week02/something.html)
