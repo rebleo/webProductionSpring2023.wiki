@@ -10,7 +10,7 @@
 * Mete - [mete's site](https://metemetioglu.github.io)
 * MAliya
 * Sofia
-* Fairoz
+* Fairoz - [Fairoz's site](https://fairozraisha.github.io)
 * Mubassira
 * Yasmine- [Yasmine’s site](https://yasminetouta.github.io)
 * Emmanuel
