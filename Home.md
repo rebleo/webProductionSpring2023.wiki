@@ -3,7 +3,7 @@
 * Neena - [Neena's site](http://neenabousquet.github.io)
 * Simeon - [Simeon's site](https://scoulter01.github.io) 🦦
 * Yaya
-* Youssef
+* Youssef - [Youssef's site](https://juke-duke.github.io/)
 * Fanny - [Fanny's site](https://fannyjasmin.github.io/)
 * Ivan - [Ivan's site](https://xivani.github.io/)
 * Gabriel - [Gabriel's site](https://hoikent.github.io/)
