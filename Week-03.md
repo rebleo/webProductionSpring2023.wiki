@@ -20,3 +20,4 @@
   * consideration given to design, how can you use scale + images to create a dynamic webpage?
 
 ##### Berger response sites:
+Simeon ~ https://scoulter01.github.io/Readings.html
