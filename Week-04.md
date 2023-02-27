@@ -6,6 +6,7 @@
 * intro to net art and [the net.art pair programming project](https://github.com/rebleo/webProductionSpring2023/tree/main/week05)
 
 ##### Assignment for Monday March 6
+* Catch up on all past assignment sites!
 * Reading: [Aureia Harvey + the Future of Digital Sculpture](https://www.rightclicksave.com/article/auriea-harvey-and-the-future-of-digital-sculpture?hss_channel=tw-1486737250826211340) - 2021 + [The History of net art](https://oldobjectsnewideas.com/_reading/greene_netart.pdf) - 2014
 * Research: Look through [Rhizome's net.art Anthology](https://anthology.rhizome.org/) or [Chronus Art Center's WE-LINK online exhibitions](http://we-link.chronusartcenter.org/) - find a few projects you think are interesting. Be prepared for next week to break up into partners or groups of three to begin work on a pair programming project related to the net artworks
 
