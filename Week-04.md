@@ -12,6 +12,7 @@
 
 
 ###### Reading Response Site:
+* please post by 6pm Sunday evening
 * Create a **FRESH CSS** file - do not reuse any code from last week. Should start from scratch every week until we get to larger projects. 
 * Create a web page that responds to the Aureia Harvey interview (using the net.art article for context). Must include text and image. Include box model properties: padding, margin + border
 * Your site must be live on Github Pages and include: 
