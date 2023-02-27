@@ -9,7 +9,6 @@
 * Gabriel - [Gabriel's site](https://hoikent.github.io/)
 * Mete - [mete's site](https://metemetioglu.github.io)
 * MAliya
-* Sofia
 * Fairoz - [Fairoz's site](https://fairozraisha.github.io)
 * Mubassira
 * Yasmine- [Yasmine’s site](https://yasminetouta.github.io)
