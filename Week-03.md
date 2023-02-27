@@ -20,5 +20,5 @@
   * consideration given to design, how can you use scale + images to create a dynamic webpage?
 
 ##### Berger response sites:
-Simeon ~ [My Berger Response](https://scoulter01.github.io/Readings.html)
-Yasmine 
+* Simeon ~ [My Berger Response](https://scoulter01.github.io/Readings.html)
+* Yasmine [yasmine's response](https://yasminetouta.github.io/pageTwo.html)
