@@ -22,3 +22,4 @@
 ##### Berger response sites:
 * Simeon ~ [My Berger Response](https://scoulter01.github.io/Readings.html)
 * Yasmine [yasmine's response](https://yasminetouta.github.io/pageTwo.html)
+* Youssef ~ [Youssef's site](https://juke-duke.github.io/)
