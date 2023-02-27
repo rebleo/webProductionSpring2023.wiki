@@ -1,10 +1,8 @@
 ##### Monday February 27 - Assignment #2 - positioning Ways of Seeing Due
 * Review the Box Model 
 * Review class + ids
-* Intro to responsive web dev
-  * Flex display
 * intro to net art and [the net.art pair programming project](https://github.com/rebleo/webProductionSpring2023/tree/main/week05)
-
+* [screen recording from class](https://nyu.zoom.us/rec/share/2NQ1iMri8tTv2VxbS3hyJXhQLIk4s71iRmhTPGq3AJo2dsnCIeJRjY-wJhXv0ll4.xuhl-OvpnXwISPuH?startTime=1677525770000)
 ##### Assignment for Monday March 6
 * Catch up on all past assignment sites!
 * Reading: [Aureia Harvey + the Future of Digital Sculpture](https://www.rightclicksave.com/article/auriea-harvey-and-the-future-of-digital-sculpture?hss_channel=tw-1486737250826211340) - 2021 + [The History of net art](https://oldobjectsnewideas.com/_reading/greene_netart.pdf) - 2014
