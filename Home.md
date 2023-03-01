@@ -10,7 +10,7 @@
 * Mete - [mete's site](https://metemetioglu.github.io)
 * MAliya
 * Fairoz - [Fairoz's site](https://fairozraisha.github.io)
-* Mubassira
+* Mubassira - [Mubassira's site](https://mubassira02.github.io)
 * Yasmine- [Yasmine’s site](https://yasminetouta.github.io)
 * Emmanuel
 * Anson - [Anson's site](https://maxmilk.github.io/)
