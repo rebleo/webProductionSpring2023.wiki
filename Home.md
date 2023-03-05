@@ -12,5 +12,5 @@
 * Fairoz - [Fairoz's site](https://fairozraisha.github.io)
 * Mubassira - [Mubassira's site](https://mubassira02.github.io)
 * Yasmine- [Yasmine’s site](https://yasminetouta.github.io)
-* Emmanuel- [Emmanuel's site] (https://manny919.github.io/)
+* Emmanuel- [Emmanuel's site](https://manny919.github.io/)
 * Anson - [Anson's site](https://maxmilk.github.io/)
