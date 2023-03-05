@@ -8,7 +8,7 @@
 * Ivan - [Ivan's site](https://xivani.github.io/)
 * Gabriel - [Gabriel's site](https://hoikent.github.io/)
 * Mete - [mete's site](https://metemetioglu.github.io)
-* MAliya
+* Maliyah - [Maliyah's site](https://maliyaham.github.io)
 * Fairoz - [Fairoz's site](https://fairozraisha.github.io)
 * Mubassira - [Mubassira's site](https://mubassira02.github.io)
 * Yasmine- [Yasmine’s site](https://yasminetouta.github.io)
