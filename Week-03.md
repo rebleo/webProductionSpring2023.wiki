@@ -24,3 +24,4 @@
 * Yasmine [yasmine's response](https://yasminetouta.github.io/pageTwo.html)
 * Youssef ~ [Youssef's site](https://juke-duke.github.io/)
 * Fanny ~ [Fanny's Berger Response](https://fannyjasmin.github.io/HW2.html)
+* Maliyah ~ [Maliyah's Response](https://maliyaham.github.io/berger.html)
