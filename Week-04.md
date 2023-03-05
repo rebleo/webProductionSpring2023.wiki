@@ -22,3 +22,4 @@
   * consideration given to design, how can you use scale + images to create a dynamic webpage?
 
 ##### Assignment #3 Harvey Responses:
+yasmine harvey response (https://yasminetouta.github.io/harvey.html)
