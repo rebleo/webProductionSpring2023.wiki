@@ -2,7 +2,7 @@
 * Discuss Harvey response sites
 * net.art !!
 * figure out net.art pair + breakout rooms to discuss with yr partner
-
+* Responsive Resources - [here](https://github.com/rebleo/webProductionSpring2023/tree/main/week04)
 
 
 ##### Assignment for Monday March  #4 + #5 net.art
