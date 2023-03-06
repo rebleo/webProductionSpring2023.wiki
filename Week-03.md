@@ -21,7 +21,7 @@
 
 ##### Berger response sites:
 * Simeon ~ [My Berger Response](https://scoulter01.github.io/Readings.html)
-* Yasmine [yasmine's response](https://yasminetouta.github.io/pageTwo.html)
+* Yasmine [yasmine's response](https://yasminetouta.github.io/Berger.html)
 * Youssef ~ [Youssef's site](https://juke-duke.github.io/)
 * Fanny ~ [Fanny's Berger Response](https://fannyjasmin.github.io/HW2.html)
 * Maliyah ~ [Maliyah's Response](https://maliyaham.github.io/berger.html)
