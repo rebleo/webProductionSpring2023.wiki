@@ -19,6 +19,6 @@
 * Emmanuel + Gabriel
 * Adiba + Simeon
 * Neena + Yasmine- {My boyfriend came back from war}(https://sites.rhizome.org/anthology/lialina.html)
-* Maliyah + Mubassira- (Lungs) https://anthology.rhizome.org/lungs
+* Maliyah + Mubassira- [Lungs](https://anthology.rhizome.org/lungs)
 * Yaya, Ivan + Anson
 
