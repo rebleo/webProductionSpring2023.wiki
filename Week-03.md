@@ -25,4 +25,4 @@
 * Youssef ~ [Youssef's site](https://juke-duke.github.io/)
 * Fanny ~ [Fanny's Berger Response](https://fannyjasmin.github.io/HW2.html)
 * Maliyah ~ [Maliyah's Response](https://maliyaham.github.io/berger.html)
-* Neena ~ [Neena's Way of Seeing](
+* Neena ~ [Neena's Way of Seeing](https://neenabousquet.github.io/week02/homepage2.html)
