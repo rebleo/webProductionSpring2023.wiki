@@ -6,6 +6,7 @@
 
 
 ##### Assignment for Monday March  #4 + #5 net.art
+* I will be going through all past assignemnts - so March 20th is the last time to hand in those reading responses for full credit.
 * [net.art pair programming project!!](https://github.com/rebleo/webProductionSpring2023/tree/main/week05#readme)
 * [flexbox froggie](https://flexboxfroggy.com/)
 * [grid garden](https://cssgridgarden.com/)
@@ -16,7 +17,7 @@
 * Fairoz + Fanny
 * Emmanuel + Gabriel
 * Adiba + Simeon
-* Neena + Yasmine- (My boyfriend came back from war)- [https://sites.rhizome.org/anthology/lialina.html]
+* Neena + Yasmine- [My boyfriend came back from war]- https://sites.rhizome.org/anthology/lialina.html
 * Maliyah + Mubassira
 * Yaya, Ivan + Anson
 
