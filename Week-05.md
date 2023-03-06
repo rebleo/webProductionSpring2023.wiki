@@ -2,6 +2,8 @@
 * Discuss Harvey response sites
 * net.art !!
 * figure out net.art pair + breakout rooms to discuss with yr partner
+* [class recording](https://nyu.zoom.us/rec/share/igr5f_UJSxBgOTotLeiqN-zG7DmZGmQupvwVGu2WYYakMTgJJ_cLsCmprtfRHdiG.PWJe0vCDP9Jh_Add)
+  * do not get used to relying on these recordings! i do not anticipate recording future classes...
 * Responsive Resources - [here](https://github.com/rebleo/webProductionSpring2023/tree/main/week04)
 
 
