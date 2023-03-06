@@ -20,3 +20,4 @@ Reading: John Berger -  Ways Of Seeing episodes 1, 2, 3, 4 (approx 1 hour 45 min
 #### Berger response sites
 * simeon - [ways fo seeing? more like ways fo clicking](http://github.io/week02/something.html)
 * Gabriel - [week 2 HW](https://hoikent.github.io/week_01/week_01_HW.html)
+* Yasmine [yasmine's response](https://yasminetouta.github.io/bernerLee.html)
