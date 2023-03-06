@@ -17,7 +17,7 @@
 * Mete + Youssef
 * Fairoz + Fanny
 * Emmanuel + Gabriel
-* Adiba + Simeon {Nastnets} (https://anthology.rhizome.org/nasty-nets)
+* Adiba + Simeon [Nastnets] (https://anthology.rhizome.org/nasty-nets)
 * Neena + Yasmine- {My boyfriend came back from war}(https://sites.rhizome.org/anthology/lialina.html)
 * Maliyah + Mubassira- [Lungs](https://anthology.rhizome.org/lungs)
 * Yaya, Ivan + Anson
