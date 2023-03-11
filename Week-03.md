@@ -24,6 +24,7 @@
 * Yasmine [yasmine's response](https://yasminetouta.github.io/Berger.html)
 * Youssef ~ [Youssef's site](https://juke-duke.github.io/)
 * Fanny ~ [Fanny's Berger Response](https://fannyjasmin.github.io/HW2.html)
+* Mete [Berger Videos Response](https://metemetioglu.github.io/readingresponse2.html)
 * Maliyah ~ [Maliyah's Response](https://maliyaham.github.io/berger.html)
 * Neena ~ [Neena's Way of Seeing](https://neenabousquet.github.io/week02/homepage2.html)
 * Gabriel ~ [Gabriel's Way of Seeing](https://hoikent.github.io/week_02/week_02_HW.html)
