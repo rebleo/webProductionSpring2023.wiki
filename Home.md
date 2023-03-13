@@ -2,7 +2,7 @@
 * Adiba - [Adiba's site](https://aadrita65.github.io)
 * Neena - [Neena's site](http://neenabousquet.github.io)
 * Simeon - [Simeon's site](https://scoulter01.github.io) 🦦
-* Yaya
+* Yaya - [Yaya's Website](https://yayad0.github.io/)
 * Youssef - [Youssef's site](https://juke-duke.github.io/)
 * Fanny - [Fanny's site](https://fannyjasmin.github.io/)
 * Ivan - [Ivan's site](https://xivani.github.io/)
