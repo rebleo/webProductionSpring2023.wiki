@@ -15,7 +15,7 @@
 
 ###### net.art pairs + projects:
 * Mete + Youssef
-* Fairoz + Fanny
+* Fairoz + Fanny [Arcangel Surfware](https://anthology.rhizome.org/arcangel-surfware)
 * Emmanuel + Gabriel- [StarryNight](https://anthology.rhizome.org/starrynight)
 * Adiba + Simeon [Nastynets](https://anthology.rhizome.org/nasty-nets)
 * Neena + Yasmine- {My boyfriend came back from war}(https://sites.rhizome.org/anthology/lialina.html)
