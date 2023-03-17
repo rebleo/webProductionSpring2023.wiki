@@ -19,6 +19,6 @@
 * Emmanuel + Gabriel- [StarryNight](https://anthology.rhizome.org/starrynight)
 * Adiba + Simeon [Nastynets](https://anthology.rhizome.org/nasty-nets)
 * Neena + Yasmine- {My boyfriend came back from war}(https://sites.rhizome.org/anthology/lialina.html)
-* Maliyah + Mubassira- [Lungs](https://anthology.rhizome.org/lungs) [Pair Project Page] (https://maliyaham.github.io/pairpresentation.html)
+* Maliyah + Mubassira- [Lungs](https://anthology.rhizome.org/lungs) https://maliyaham.github.io/pairpresentation.html
 * Yaya, Ivan + Anson
 
