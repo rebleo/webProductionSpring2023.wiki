@@ -2,4 +2,4 @@
 * Pair programming presentations
 Neena+Yasmine - [My Boyfriend Came Back From War](https://my-boyfriend-came-back-from-the-war-presentation-.glitch.me)
 
-Maliyah+Mubassira - [Lungs] (https://maliyaham.github.io/pairpresentation.html)
+Maliyah+Mubassira - [Lungs](https://maliyaham.github.io/pairpresentation.html)
