@@ -4,4 +4,4 @@ Neena+Yasmine - [My Boyfriend Came Back From War](https://my-boyfriend-came-back
 
 Maliyah+Mubassira - [Lungs](https://maliyaham.github.io/pairpresentation.html)
 
-Simeon & Adiba- [NastyNets] (https://scoulter01.github.io/Project1.html)
+Simeon & Adiba - [NastyNets](https://scoulter01.github.io/Project1.html)
