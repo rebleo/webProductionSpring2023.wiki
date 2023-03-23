@@ -9,4 +9,3 @@ Maliyah+Mubassira - [Lungs](https://maliyaham.github.io/pairpresentation.html)
 Simeon & Adiba - [NastyNets](https://scoulter01.github.io/Project1.html)
 
 Mete + Youssef [We Leak Too](https://github.com/metemetioglu/netartproject)
-I 
