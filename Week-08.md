@@ -1,6 +1,6 @@
 ##### Monday March 27 - Class site check in!
 * CSS Review / class site code studio
-* CSS Animations
+* CSS Animations - [class recording](https://nyu.zoom.us/rec/share/4PIwtSJqqaRK_Oxi4K1pLe8UWID9GrG7IwHJlnXnX8Uft6W3iMRvOfkDaa9PywIM.MsiU55PJH8DSTvwF)
 
 ##### CSS Review student-found resources!
 * Fairoz + Simeon
