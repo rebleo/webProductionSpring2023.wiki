@@ -5,7 +5,8 @@
 ##### CSS Review student-found resources!
 * Fairoz + Simeon
 * Emmanual + Gabe
-* Adiba + Yaya
+* Adiba + Yaya - https://www.joshwcomeau.com/css/interactive-guide-to-flexbox/
+
 * Anson, Fanny + Youssef
     - https://blog.logrocket.com/how-to-style-forms-with-css-a-beginners-guide/ (Youssef)
 
