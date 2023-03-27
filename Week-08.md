@@ -4,7 +4,7 @@
 
 ##### CSS Review student-found resources!
 * Fairoz + Simeon
-* Emmanual + Gabe
+* Emmanual + Gabe - https://www.youtube.com/watch?v=d-MHl_Q_hp8&list=PL4cUxeGkcC9itC4TxYMzFCfveyutyPOCY&index=2
 * Adiba + Yaya - https://www.joshwcomeau.com/css/interactive-guide-to-flexbox/
 
 * Anson, Fanny + Youssef
