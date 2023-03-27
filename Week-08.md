@@ -7,6 +7,8 @@
 * Emmanual + Gabe
 * Adiba + Yaya
 * Anson, Fanny + Youssef
+    - https://blog.logrocket.com/how-to-style-forms-with-css-a-beginners-guide/
+
 
 ##### Assignment #6 CSS animations - Read either of the below texts in advance of Thursday's class
 * [Disney's 12 Principles of Animation](https://oldobjectsnewideas.com/_reading/Disney12Principles.pdf), 
