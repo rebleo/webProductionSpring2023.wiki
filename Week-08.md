@@ -7,7 +7,7 @@
 * Emmanual + Gabe
 * Adiba + Yaya
 * Anson, Fanny + Youssef
-    - https://blog.logrocket.com/how-to-style-forms-with-css-a-beginners-guide/
+    - https://blog.logrocket.com/how-to-style-forms-with-css-a-beginners-guide/ (Youssef)
 
 
 ##### Assignment #6 CSS animations - Read either of the below texts in advance of Thursday's class
