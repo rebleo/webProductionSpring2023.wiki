@@ -6,7 +6,7 @@
 ##### Animation + Mcluhan responses:
 * Gabriel -  [HoiKent.github.io](https://hoikent.github.io/week_08/week_08_animation.html) + [McLuhan]()
 * Simeon - [animation response](https://scoulter01.github.io/W9.html) McLuhan
-* Fanny - [this is the title of the link](https://fannyjasmin.github.io/Week8/ReadingRes.html) McLuhan
+* Fanny - [McLuhan Response](https://fannyjasmin.github.io/Week8/ReadingRes.html) 
 ***
 ##### Assignment: Final Project Presentations
 * Using HTML, CSS and some javascript - create a slide deck to present your final project idea. 
