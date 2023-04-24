@@ -3,6 +3,8 @@
 * Intro to the DOM
 * programming in the browser
 
+##### Animation + Mcluhan responses:
+
 ##### Assignment: Final Project Presentations
 * Using HTML, CSS and some javascript - create a slide deck to present your final project idea. 
 Presentation should include: 
