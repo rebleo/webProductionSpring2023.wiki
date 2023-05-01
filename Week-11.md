@@ -16,5 +16,6 @@ Presentation should include:
   * Design strategy
   * Research and include specific libraries, CSS properties and JS functions y'all plan to utilize
   * Post a link to your slidedeck [here]
+- [Youssef Final Project In Progress](https://juke-duke.github.io/Echo/index.html)
 
 
