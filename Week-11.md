@@ -15,7 +15,9 @@ Presentation should include:
   * Wireframe(s)
   * Design strategy
   * Research and include specific libraries, CSS properties and JS functions y'all plan to utilize
-  * Post a link to your slidedeck [here]
+  * Post a link to your slidedeck [here] 
+- Yasmine’s final project proposal: https://final-presentation.glitch.me/
 - [Youssef Final Project In Progress](https://juke-duke.github.io/Echo/index.html)
+
 
 
