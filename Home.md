@@ -5,7 +5,6 @@
 * Yaya - [Yaya's Website](https://yayad0.github.io/medp_website)
 * Youssef - [Youssef's site](https://juke-duke.github.io/)
 * Fanny - [Fanny's site](https://fannyjasmin.github.io/)
-* Ivan - [Ivan's site](https://xivani.github.io/)
 * Gabriel - [Gabriel's site](https://hoikent.github.io/)
 * Mete - [mete's site](https://metemetioglu.github.io)
 * Maliyah - [Maliyah's site](https://maliyaham.github.io)
