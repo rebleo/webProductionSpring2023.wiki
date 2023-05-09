@@ -29,4 +29,4 @@
 * Neena ~ [Neena's Way of Seeing](https://neenabousquet.github.io/week02/homepage2.html)
 * Gabriel ~ [Gabriel's Way of Seeing](https://hoikent.github.io/week_02/week_02_HW.html)
 * Ivan ~[Ivan's Berger Response](https://xivani.github.io/bergerreading.html)
-* Adiba- [Berger Response] (https://aadrita65.github.io/WEEK%202/week2.html)
+* Adiba- [Berger Response](https://aadrita65.github.io/WEEK%202/week2.html)
