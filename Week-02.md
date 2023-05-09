@@ -23,3 +23,4 @@ Reading: John Berger -  Ways Of Seeing episodes 1, 2, 3, 4 (approx 1 hour 45 min
 * Yasmine [yasmine's response](https://yasminetouta.github.io/bernerLee.html)
 * Maliyah [Berger's Response](https://maliyaham.github.io/berger.html)
 * Mete [Berger Reading Response](https://metemetioglu.github.io/readingresponse2.html)
+* Adiba -[Berger's Response](http://127.0.0.1:5501/WEEK%202/week2.html)
