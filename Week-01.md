@@ -30,3 +30,4 @@
 * rebecca - [my code](https://twitter.com/rebeccaleopold/status/1620150051204116480/photo/1) + [mysite](https://twitter.com/rebeccaleopold/status/1620150051204116480/photo/2)
 * mete - [Bush & Lee Reading Response](https://metemetioglu.github.io/readingresponse1.html)
 * maliyah - [Bush & Burners-Lee](https://maliyaham.github.io/bush+lee.html)
+* adiba - [Bush & Lee Response](https://aadrita65.github.io/WEEK%201/week1.html)
