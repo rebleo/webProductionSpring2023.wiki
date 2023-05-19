@@ -34,4 +34,4 @@ Ivan - [Harvey Response](https://xivani.github.io/harvey.html)
 
 Adiba - [Harvey Response](https://aadrita65.github.io/WEEK%203/week3.html)
 
-Gabriel - [Harvey Response](h[Harvey Response](https://aadrita65.github.io/WEEK%203/week3.html))
+Gabriel - [Harvey Response](https://hoikent.github.io/week_04/week_04_HW.html)
