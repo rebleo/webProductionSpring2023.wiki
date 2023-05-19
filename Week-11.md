@@ -4,7 +4,7 @@
 * programming in the browser
 
 ##### Animation + Mcluhan responses:
-* Gabriel -  [Animation](https://hoikent.github.io/week_08/week_08_animation.html) + [McLuhan]()
+* Gabriel -  [Animation](https://hoikent.github.io/week_08/week_08_animation.html) + [McLuhan](https://hoikent.github.io/week_11/McLuhan.html)
 * Simeon - [Media Massage response](https://scoulter01.github.io/W9.html) 
 * Fanny - [McLuhan Response](https://fannyjasmin.github.io/Week8/ReadingRes.html) 
 * Maliyah - [McLuhan Response](https://maliyaham.github.io/mcluhan.html)
