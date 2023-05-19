@@ -17,3 +17,4 @@ https://web.dev/learn/css/flexbox/ (Adiba)
 * Create a web page reading assignment, using CSS animations / transitions that implements something you learned in the text. 
 
 ###### Animation Response sites:
+Gabriel [animation](https://hoikent.github.io/week_08/week_08_animation.html)
